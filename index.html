@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Josh ❤️</title>
+<style>
+body{
+    font-family: Arial, sans-serif;
+    max-width: 700px;
+    margin: auto;
+    padding: 40px;
+    text-align: center;
+    background: #fff;
+}
+
+.card{
+    margin: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+button{
+    padding: 10px 20px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>For Josh ❤️</h1>
+
+<div class="card">
+<h2>A Little Note</h2>
+<p>
+No matter how much we fight, I never stop caring about you.
+</p>
+</div>
+
+<div class="card">
+<button onclick="showMessage()">Open This</button>
+
+<p id="message" style="display:none;">
+Thank you for every memory, every laugh, and every moment.
+</p>
+</div>
+
+<script>
+function showMessage(){
+document.getElementById("message").style.display="block";
+}
+</script>
+
+</body>
+</html>
